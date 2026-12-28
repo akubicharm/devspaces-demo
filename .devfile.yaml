@@ -4,7 +4,8 @@ metadata:
 components:
   - name: dev-tooling
     container:
-      image: registry.redhat.io/devspaces/udi-base-rhel10:latest
+      # image: registry.redhat.io/devspaces/udi-base-rhel10:latest
+      image: registry.redhat.io/devspaces/udi-rhel9:latest
       endpoints:
         - name: http-3000
           targetPort: 3000
